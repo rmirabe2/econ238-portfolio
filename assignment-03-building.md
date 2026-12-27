@@ -10,10 +10,6 @@ America says it wants a clean-energy future, but building the power lines, react
 
 [Can't play it? Download the recording](week3-conversation.mp3) · Recorded with Classmate.
 
-## Synthesis
-
-[350–500 words, your argument]
-
 ## Sources
 
 - [Brian Potter — How NEPA Works (Construction Physics)](https://www.construction-physics.com/p/how-nepa-works)

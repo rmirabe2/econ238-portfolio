@@ -2,6 +2,12 @@
 
 Welcome! This site collects my public work for ECON 238. Each page is a finished piece written for a general audience, with links to the sources I used.
 
+**[View the site](https://rmirabe2.github.io/econ238-portfolio/)**
+
+## Final project
+
+[Who Pays for the Clean Grid?](https://rmirabe2.github.io/econ238-portfolio/assignment-14-who-pays-for-the-clean-grid.html) compares how Michigan and New York pay for the batteries their clean energy goals depend on, built around an interview from inside Michigan's state government.
+
 ## Assignments
 
 - [Week 12 Coase: The Problem of Social Cost, My Notes](https://rmirabe2.github.io/econ238-portfolio/assignment-12-coase.html) ([PDF](https://rmirabe2.github.io/econ238-portfolio/Week_12_Coase_Notes.pdf))
